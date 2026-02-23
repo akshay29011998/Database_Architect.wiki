@@ -8,6 +8,6 @@ This wiki contains step-by-step guides for tools, setup, and development workflo
 
 ## 🚀 Getting Started Guides
 
-- [How to Create GitHub Account](How-to-create-github-account)
+- [How to Create GitHub Account](How-to-Create-Github-Account)
 
 
